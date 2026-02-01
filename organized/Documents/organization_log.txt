@@ -1,0 +1,31 @@
+[2026-02-01 19:14:18] File Organizer script initialized.
+[2026-02-01 19:16:22] File Organizer script initialized.
+[2026-02-01 19:16:22] Categorization Test: report.pdf -> Documents
+[2026-02-01 19:16:22] Categorization Test: data.tar.gz -> Archives
+[2026-02-01 19:16:22] Categorization Test: README.md -> Documents
+[2026-02-01 19:16:22] Categorization Test: script.PY -> Code
+[2026-02-01 19:16:22] Categorization Test: .env -> System/Hidden
+[2026-02-01 19:16:22] Categorization Test: no_extension_file -> Uncategorized
+[2026-02-01 19:16:22] Categorization Test: image.JPEG -> Images
+[2026-02-01 19:16:38] File Organizer script initialized.
+[2026-02-01 19:16:38] Categorization Test: report.pdf -> Documents
+[2026-02-01 19:16:38] Categorization Test: data.tar.gz -> Archives
+[2026-02-01 19:16:38] Categorization Test: README.md -> Documents
+[2026-02-01 19:16:38] Categorization Test: script.PY -> Code
+[2026-02-01 19:16:38] Categorization Test: .env -> System/Hidden
+[2026-02-01 19:16:38] Categorization Test: no_extension_file -> Uncategorized
+[2026-02-01 19:16:38] Categorization Test: image.JPEG -> Images
+[2026-02-01 19:18:32] File Organizer script initialized.
+[2026-02-01 19:18:32] MOVED: 'test_document.pdf' -> [Documents] folder (Path: test_folder\Documents\test_document.pdf)
+[2026-02-01 19:18:32] Safety Move Test completed.
+[2026-02-01 19:19:54] File Organizer script initialized.
+[2026-02-01 19:19:54] Preview generated for test_folder with 8 items.
+[2026-02-01 19:20:03] File Organizer script initialized.
+[2026-02-01 19:20:03] Preview generated for test_folder with 8 items.
+[2026-02-01 19:21:14] File Organizer script initialized.
+[2026-02-01 19:21:15] Preview generated for test_folder with 8 items.
+[2026-02-01 19:21:21] File Organizer script initialized.
+[2026-02-01 19:21:21] Preview generated for test_folder with 8 items.
+[2026-02-01 19:22:28] Created default configuration: config.json
+[2026-02-01 19:22:28] File Organizer started. Mode: Dry Run
+[2026-02-01 19:22:45] File Organizer started. Mode: Dry Run

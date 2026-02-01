@@ -1,0 +1,4 @@
+{"timestamp": "2026-02-01 19:28:21", "type": "info", "message": "Skipping project folder: test_folder"}
+{"timestamp": "2026-02-01 19:28:31", "type": "info", "message": "Starting organization session: run_20260201_192831"}
+{"timestamp": "2026-02-01 19:28:31", "session_id": "run_20260201_192831", "type": "move", "source": "C:\\Users\\DELL\\OneDrive\\Desktop\\CAS evidence\\Python_automation\\config.json", "destination": "C:\\Users\\DELL\\OneDrive\\Desktop\\CAS evidence\\Python_automation\\organized\\Data Files\\config.json", "category": "Data Files"}
+{"timestamp": "2026-02-01 19:28:31", "session_id": "run_20260201_192831", "type": "move", "source": "C:\\Users\\DELL\\OneDrive\\Desktop\\CAS evidence\\Python_automation\\organization_log.txt", "destination": "C:\\Users\\DELL\\OneDrive\\Desktop\\CAS evidence\\Python_automation\\organized\\Documents\\organization_log.txt", "category": "Documents"}

@@ -1,0 +1,71 @@
+{
+    "file_categories": {
+        "Documents": [
+            ".pdf",
+            ".docx",
+            ".doc",
+            ".txt",
+            ".md"
+        ],
+        "Data Files": [
+            ".csv",
+            ".xlsx",
+            ".xls",
+            ".json",
+            ".xml"
+        ],
+        "Images": [
+            ".jpg",
+            ".jpeg",
+            ".png",
+            ".svg",
+            ".gif",
+            ".bmp"
+        ],
+        "Code": [
+            ".py",
+            ".ipynb",
+            ".js",
+            ".java",
+            ".cpp",
+            ".html",
+            ".css"
+        ],
+        "Archives": [
+            ".zip",
+            ".tar",
+            ".gz",
+            ".rar"
+        ]
+    },
+    "project_indicators": {
+        "files": [
+            "requirements.txt",
+            "package.json",
+            "setup.py",
+            "pom.xml",
+            "go.mod"
+        ],
+        "dirs": [
+            ".git",
+            ".venv",
+            "node_modules",
+            ".vscode",
+            ".idea"
+        ],
+        "keywords": [
+            "project",
+            "workspace",
+            "app",
+            "dev",
+            "engine"
+        ],
+        "min_mixed_files": 3
+    },
+    "settings": {
+        "source_directory": "./",
+        "destination_directory": "./organized",
+        "dry_run": true,
+        "log_file": "organization_log.txt"
+    }
+}
